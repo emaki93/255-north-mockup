@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Schedule a Tour | 255 North Apartments in Downtown Tucson, AZ</title>
+  <meta name="description" content="Contact 255 North apartments in downtown Tucson. Schedule a tour, call (520) 979-3243, or visit us at 255 N Granada Ave, Tucson, AZ 85701. Open Mon-Fri 9-6, Sat 10-5.">
+  <meta property="og:title" content="Contact & Schedule a Tour | 255 North Apartments">
+  <meta property="og:description" content="Schedule a tour of 255 North apartments in downtown Tucson. Call (520) 979-3243 or visit 255 N Granada Ave.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="nav nav-solid" id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="255 North Apartments" style="height: 40px; width: auto;">
+      </a>
+      <div class="nav-links">
+        <a href="floorplans.html">Floor Plans</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="neighborhood.html">Neighborhood</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="nav-cta">Schedule a Tour</a>
+      </div>
+      <button class="nav-mobile-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-bg" style="background-image: url('images/leasing-office.jpg');"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Get in Touch</div>
+      <h1>Schedule a Tour</h1>
+      <p>We'd love to show you around. Fill out the form below or give us a call at <a href="tel:5209793243" style="color: var(--color-yellow);">(520) 979-3243</a>.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Let's Connect</h2>
+          <p>Our leasing team is here to help you find the perfect apartment. Fill out the form and we'll reach out to schedule your personal tour of 255 North.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">&#9742;</div>
+              <div class="contact-detail-text">
+                <h4>Phone</h4>
+                <p><a href="tel:5209793243" style="color:rgba(255,255,255,0.85);">(520) 979-3243</a></p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">&#9993;</div>
+              <div class="contact-detail-text">
+                <h4>Address</h4>
+                <p>255 N Granada Ave<br>Tucson, AZ 85701</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">&#9200;</div>
+              <div class="contact-detail-text">
+                <h4>Office Hours</h4>
+                <p>Mon&ndash;Fri: 9:00 AM &ndash; 6:00 PM<br>Saturday: 10:00 AM &ndash; 5:00 PM<br>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('This is a mockup — form submission would connect to Entrata guest card API.');">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" placeholder="First name">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" placeholder="Last name">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@email.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" placeholder="(555) 555-5555">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bedrooms">Bedrooms</label>
+            <select id="bedrooms">
+              <option value="">Select layout...</option>
+              <option value="1">1 Bedroom</option>
+              <option value="2">2 Bedroom</option>
+              <option value="3">3 Bedroom</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="moveIn">Desired Move-In</label>
+            <input type="date" id="moveIn">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us about what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="255 North Apartments" style="height: 36px; width: auto;">
+          <p>Modern apartments in downtown Tucson's most vibrant neighborhood. Pet-friendly, gated community with resort-style amenities.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="floorplans.html">Floor Plans</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="neighborhood.html">Neighborhood</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Residents</h4>
+          <ul>
+            <li><a href="#">Pay Rent</a></li>
+            <li><a href="#">Maintenance</a></li>
+            <li><a href="#">Resident Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:5209793243">(520) 979-3243</a></li>
+            <li><a href="contact.html">255 N Granada Ave</a></li>
+            <li><a href="contact.html">Tucson, AZ 85701</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 255 North Apartments. A Horizon Realty Advisors Community. Equal Housing Opportunity.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Google">G</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
